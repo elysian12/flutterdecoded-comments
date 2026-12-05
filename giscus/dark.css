@@ -1,0 +1,113 @@
+/* Flutter Decoded dark theme for giscus: giscus's dark.css with the site palette (app/globals.css). */
+/*! MIT License
+ * Copyright (c) 2018 GitHub Inc.
+ * https://github.com/primer/primitives/blob/main/LICENSE
+ */
+
+main {
+  --color-prettylights-syntax-comment: #8b949e;
+  --color-prettylights-syntax-constant: #79c0ff;
+  --color-prettylights-syntax-entity: #d2a8ff;
+  --color-prettylights-syntax-storage-modifier-import: #c9d1d9;
+  --color-prettylights-syntax-entity-tag: #7ee787;
+  --color-prettylights-syntax-keyword: #ff7b72;
+  --color-prettylights-syntax-string: #a5d6ff;
+  --color-prettylights-syntax-variable: #ffa657;
+  --color-prettylights-syntax-brackethighlighter-unmatched: #f85149;
+  --color-prettylights-syntax-invalid-illegal-text: #f0f6fc;
+  --color-prettylights-syntax-invalid-illegal-bg: #8e1519;
+  --color-prettylights-syntax-carriage-return-text: #f0f6fc;
+  --color-prettylights-syntax-carriage-return-bg: #b62324;
+  --color-prettylights-syntax-string-regexp: #7ee787;
+  --color-prettylights-syntax-markup-list: #f2cc60;
+  --color-prettylights-syntax-markup-heading: #1f6feb;
+  --color-prettylights-syntax-markup-italic: #c9d1d9;
+  --color-prettylights-syntax-markup-bold: #c9d1d9;
+  --color-prettylights-syntax-markup-deleted-text: #ffdcd7;
+  --color-prettylights-syntax-markup-deleted-bg: #67060c;
+  --color-prettylights-syntax-markup-inserted-text: #aff5b4;
+  --color-prettylights-syntax-markup-inserted-bg: #033a16;
+  --color-prettylights-syntax-markup-changed-text: #ffdfb6;
+  --color-prettylights-syntax-markup-changed-bg: #5a1e02;
+  --color-prettylights-syntax-markup-ignored-text: #c9d1d9;
+  --color-prettylights-syntax-markup-ignored-bg: #1158c7;
+  --color-prettylights-syntax-meta-diff-range: #d2a8ff;
+  --color-prettylights-syntax-brackethighlighter-angle: #8b949e;
+  --color-prettylights-syntax-sublimelinter-gutter-mark: #484f58;
+  --color-prettylights-syntax-constant-other-reference-link: #a5d6ff;
+  --color-btn-text: #f3ebe1;
+  --color-btn-bg: #25201b;
+  --color-btn-border: #6b6157;
+  --color-btn-shadow: none;
+  --color-btn-inset-shadow: none;
+  --color-btn-hover-bg: #4a2c1d;
+  --color-btn-hover-border: #6b6157;
+  --color-btn-active-bg: #7a4429;
+  --color-btn-active-border: #6b6157;
+  --color-btn-selected-bg: #4a2c1d;
+  --color-btn-primary-text: #ffffff;
+  --color-btn-primary-bg: #e0774a;
+  --color-btn-primary-border: #6b6157;
+  --color-btn-primary-shadow: 1.5px 2.5px 0 #6b6157;
+  --color-btn-primary-inset-shadow: none;
+  --color-btn-primary-hover-bg: #e88a5f;
+  --color-btn-primary-hover-border: #6b6157;
+  --color-btn-primary-selected-bg: #f6b088;
+  --color-btn-primary-selected-shadow: none;
+  --color-btn-primary-disabled-text: #ffffff;
+  --color-btn-primary-disabled-bg: #7a4429;
+  --color-btn-primary-disabled-border: #6b6157;
+  --color-action-list-item-default-hover-bg: #4a2c1d;
+  --color-segmented-control-bg: #171411;
+  --color-segmented-control-button-bg: #25201b;
+  --color-segmented-control-button-selected-border: #6b6157;
+  --color-fg-default: #f3ebe1;
+  --color-fg-muted: #a69c90;
+  --color-fg-subtle: #a69c90;
+  --color-canvas-default: #25201b;
+  --color-canvas-overlay: #25201b;
+  --color-canvas-inset: #1e1a16;
+  --color-canvas-subtle: #1e1a16;
+  --color-border-default: #4d453c;
+  --color-border-muted: #3a332c;
+  --color-neutral-muted: rgb(107 97 87 / 14%);
+  --color-accent-fg: #f6b088;
+  --color-accent-emphasis: #e0774a;
+  --color-accent-muted: rgb(224 119 74 / 40%);
+  --color-accent-subtle: #4a2c1d;
+  --color-success-fg: #86c477;
+  --color-attention-fg: #d29922;
+  --color-attention-muted: rgb(187 128 9 / 40%);
+  --color-attention-subtle: rgb(187 128 9 / 15%);
+  --color-danger-fg: #ff8a7a;
+  --color-danger-muted: rgb(248 81 73 / 40%);
+  --color-danger-subtle: #3e1f1b;
+  --color-primer-shadow-inset: none;
+  --color-scale-gray-7: #21262d;
+  --color-scale-blue-8: #0c2d6b;
+
+  /*! Extensions from @primer/css/alerts/flash.scss */
+  --color-social-reaction-bg-hover: #1e1a16;
+  --color-social-reaction-bg-reacted-hover: #4a2c1d;
+}
+
+main .pagination-loader-container {
+  background-image: url("https://github.com/images/modules/pulls/progressive-disclosure-line-dark.svg");
+}
+
+main .gsc-loading-image {
+  background-image: url("https://github.githubassets.com/images/mona-loading-dark.gif");
+}
+
+/* Site shapes: 1.5px ink edge, 12px radius, offset "pop" shadow. */
+main { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+main .gsc-comment-box:not(.gsc-comment-box-is-reply),
+main .gsc-comment > div { border: 1.5px solid #6b6157; border-radius: 12px; box-shadow: 1.5px 2.5px 0 #6b6157; overflow: hidden; }
+main .gsc-comment-box-tabs { border-bottom-color: #3a332c; }
+main .gsc-comment-box-textarea { background: #1e1a16; border-color: #3a332c; border-radius: 10px; }
+main .gsc-comment-box-textarea:focus { border-color: #e0774a; box-shadow: 0 0 0 3px rgb(224 119 74 / 25%); }
+main .btn { border-width: 1.5px; border-radius: 10px; font-weight: 600; }
+main .btn-primary { transition: transform 0.12s, box-shadow 0.12s; }
+main .btn-primary:hover:not(:disabled) { transform: translate(-1px, -1px); box-shadow: 2.5px 3.5px 0 #6b6157; }
+main .gsc-comments-count, main .gsc-reactions-count { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: -0.01em; }
+main .gsc-reactions-button, main .gsc-social-reaction-summary-item { border-color: #4d453c; }
